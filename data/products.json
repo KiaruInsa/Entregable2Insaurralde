@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remera deportiva",
+    "precio": 2499.0,
+    "descripcion": "Remera de algodón - talle único"
+  },
+  {
+    "id": 2,
+    "nombre": "Short entrenamiento",
+    "precio": 1999.0,
+    "descripcion": "Short liviano para correr"
+  },
+  {
+    "id": 3,
+    "nombre": "Zapatillas",
+    "precio": 8999.0,
+    "descripcion": "Zapatillas deportivas, suela antideslizante"
+  }
+]
